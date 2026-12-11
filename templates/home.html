@@ -1,0 +1,531 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diabetes Risk Prediction</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #eaf7f7;
+            color: #333;
+        }
+
+        header {
+            background: #087f8c;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #075985;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: #d9f2f2;
+        }
+
+        .hero h1 {
+            color: #087f8c;
+            font-size: 35px;
+        }
+
+        .hero p {
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #087f8c;
+            color: white;
+            padding: 13px 25px;
+            text-decoration: none;
+            border-radius: 7px;
+            margin-top: 15px;
+        }
+
+        .btn:hover {
+            background: #075985;
+        }
+
+        .section {
+            background: white;
+            margin: 25px auto;
+            padding: 30px;
+            max-width: 1000px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #087f8c;
+        }
+
+        .section p {
+            line-height: 1.7;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #f0fafa;
+            padding: 20px;
+            border-radius: 10px;
+            line-height: 1.6;
+        }
+
+        .card h3 {
+            color: #087f8c;
+        }
+
+        .high { background: #ffe5e5; }
+        .moderate { background: #fff4d6; }
+        .low { background: #e1f7e9; }
+
+        .disclaimer {
+            background: #fff4d6;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #075985;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width: 600px) {
+            nav a {
+                font-size: 13px;
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+            }
+
+            .section {
+                margin: 15px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>💙 Diabetes Care</h1>
+    <p>Machine Learning Based Diabetes Risk Analysis</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="/">Home</a>
+    <a href="#features">Features</a>
+    <a href="#risk">Risk Categories</a>
+    <a href="#exercise">Exercise</a>
+    <a href="#food">Food</a>
+    <a href="#awareness">Awareness</a>
+    <a href="#medicine">Medicine</a>
+    <a href="#doctors">Doctors</a>
+    <a href="#statistics">Statistics</a>
+    <a href="#about">About</a>
+    <a href="/start">Prediction</a>
+</nav>
+
+<!-- HOME -->
+<div class="hero">
+    <h1>🩺 Diabetes Risk Prediction</h1>
+
+    <h2>Machine Learning Based Diabetes Risk Analysis</h2>
+
+    <p>
+        Understand your health and lifestyle information
+        through a Machine Learning based web application.
+    </p>
+
+    <a href="/start" class="btn">Start Health Assessment →</a>
+</div>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+    <h2>Our Project Features</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>📝 Health Details Input</h3>
+            <p>Enter age, BMI, blood glucose and other health details.</p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 Risk Prediction</h3>
+            <p>Predict risk using a trained Machine Learning model.</p>
+        </div>
+
+        <div class="card">
+            <h3>📊 Risk Results</h3>
+            <p>View High, Moderate or Low predicted risk categories.</p>
+        </div>
+
+        <div class="card">
+            <h3>💚 Lifestyle Awareness</h3>
+            <p>Learn about healthy food, exercise and sleep habits.</p>
+        </div>
+    </div>
+</section>
+
+<!-- RISK CATEGORIES -->
+<section class="section" id="risk">
+    <h2>Diabetes Risk Categories</h2>
+
+    <div class="cards">
+        <div class="card high">
+            <h3>🔴 High Risk</h3>
+            <p>
+                The model predicts a High risk category.
+                Discuss your health details with a healthcare professional.
+            </p>
+        </div>
+
+        <div class="card moderate">
+            <h3>🟡 Moderate Risk</h3>
+            <p>
+                Learn about balanced food, regular physical
+                activity and healthy sleep habits.
+            </p>
+        </div>
+
+        <div class="card low">
+            <h3>🟢 Low Risk</h3>
+            <p>
+                Continue healthy habits and routine
+                health check-ups.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- PREDICTION -->
+<section class="section">
+    <h2>Enter Your Health Details</h2>
+
+    <p>
+        Provide your health and lifestyle information.
+        The Machine Learning model will analyse the entered
+        details and display a predicted risk category.
+    </p>
+
+    <a href="/start" class="btn">Enter Health Details →</a>
+</section>
+
+<!-- EXERCISE -->
+<section class="section" id="exercise">
+    <h2>🏃 Healthy Exercise</h2>
+
+    <p>Regular physical activity supports overall health.</p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🚶 Walking</h3>
+            <p>Include regular walking in your daily routine.</p>
+        </div>
+
+        <div class="card">
+            <h3>🧘 Yoga</h3>
+            <p>Practice suitable yoga and stretching exercises.</p>
+        </div>
+
+        <div class="card">
+            <h3>🚴 Cycling</h3>
+            <p>Include cycling or other suitable physical activities.</p>
+        </div>
+    </div>
+</section>
+
+<!-- HEALTHY FOOD -->
+<section class="section" id="food">
+    <h2>🥗 Healthy Food Habits</h2>
+
+    <p>Choose balanced and nutritious food.</p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🥦 Green Vegetables</h3>
+            <p>Include a variety of vegetables in your meals.</p>
+        </div>
+
+        <div class="card">
+            <h3>🍎 Fresh Fruits</h3>
+            <p>Choose whole fruits as part of balanced meals.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌾 Whole Grains</h3>
+            <p>Include fibre-rich whole grains in your diet.</p>
+        </div>
+    </div>
+</section>
+
+<!-- LIFESTYLE AWARENESS -->
+<section class="section" id="awareness">
+    <h2>🌿 Diabetes Lifestyle Awareness</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🚶 Daily Exercise</h3>
+            <p>Include suitable physical activities in your routine.</p>
+        </div>
+
+        <div class="card">
+            <h3>🥗 Healthy Food</h3>
+            <p>Choose balanced meals and nutritious foods.</p>
+        </div>
+
+        <div class="card">
+            <h3>😴 Good Sleep</h3>
+            <p>Maintain a regular sleep schedule.</p>
+        </div>
+
+        <div class="card">
+            <h3>💧 Drink Water</h3>
+            <p>Drink enough water throughout the day.</p>
+        </div>
+
+        <div class="card">
+            <h3>🧘 Stress Management</h3>
+            <p>Practice relaxation and suitable stress management activities.</p>
+        </div>
+
+        <div class="card">
+            <h3>🚭 Avoid Smoking</h3>
+            <p>Avoid smoking and seek support to quit if needed.</p>
+        </div>
+    </div>
+</section>
+
+<!-- MEDICINE -->
+<section class="section" id="medicine">
+    <h2>💊 Medicine Awareness</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Medicine Information</h3>
+            <p>Learn about medicines through reliable medical sources.</p>
+        </div>
+
+        <div class="card">
+            <h3>Medical Guidance</h3>
+            <p>Follow instructions from a qualified healthcare professional.</p>
+        </div>
+
+        <div class="card">
+            <h3>Regular Check-ups</h3>
+            <p>Monitor your health through regular medical check-ups.</p>
+        </div>
+    </div>
+
+    <p><b>Important:</b> Never start, stop or change medicines without medical advice.</p>
+</section>
+
+<!-- DOCTORS -->
+<section class="section" id="doctors">
+    <h2>👨‍⚕️ Doctor Information</h2>
+
+    <p>Consult qualified healthcare professionals for medical advice.</p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🩺 Endocrinologist</h3>
+            <p>Specialist in hormone-related conditions, including diabetes.</p>
+        </div>
+
+        <div class="card">
+            <h3>👨‍⚕️ Diabetologist</h3>
+            <p>Doctor specialising in diabetes care.</p>
+        </div>
+
+        <div class="card">
+            <h3>🏥 General Physician</h3>
+            <p>Provides general health assessment and guidance.</p>
+        </div>
+    </div>
+</section>
+
+<!-- STATISTICAL ANALYSIS -->
+<section class="section" id="statistics">
+    <h2>📊 Statistical Data Analysis</h2>
+
+    <p>
+        Statistical analysis helps understand the diabetes dataset
+        using mathematical and graphical methods.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Mean and Median</h3>
+            <p>Calculate average and middle values of numerical data.</p>
+        </div>
+
+        <div class="card">
+            <h3>Standard Deviation</h3>
+            <p>Understand the spread of numerical values.</p>
+        </div>
+
+        <div class="card">
+            <h3>Risk Distribution</h3>
+            <p>Analyse the number of High, Moderate and Low risk records.</p>
+        </div>
+
+        <div class="card">
+            <h3>Correlation</h3>
+            <p>Study relationships between selected health variables.</p>
+        </div>
+
+        <div class="card">
+            <h3>Data Visualization</h3>
+            <p>Display information using charts and graphs.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT PROJECT -->
+<section class="section" id="about">
+    <h2>📘 About Our Project</h2>
+
+    <p>
+        Diabetes Risk Prediction is a Machine Learning based
+        web application developed using Python.
+        It analyses health and lifestyle details and predicts
+        High, Moderate and Low risk categories.
+    </p>
+
+    <p>
+        The project uses the Random Forest classification
+        algorithm to demonstrate Machine Learning based
+        health data analysis.
+    </p>
+
+    <h2>🎯 Project Objectives</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Data Analysis</h3>
+            <p>Study and understand health-related datasets.</p>
+        </div>
+
+        <div class="card">
+            <h3>Machine Learning</h3>
+            <p>Build a model to classify risk categories.</p>
+        </div>
+
+        <div class="card">
+            <h3>Web Application</h3>
+            <p>Provide a simple interface for entering health details.</p>
+        </div>
+
+        <div class="card">
+            <h3>Awareness</h3>
+            <p>Provide general information about healthy lifestyle habits.</p>
+        </div>
+    </div>
+
+    <h2>💻 Technologies Used</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🐍 Python</h3>
+            <p>Programming language.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌐 Flask</h3>
+            <p>Web application framework.</p>
+        </div>
+
+        <div class="card">
+            <h3>📊 Pandas</h3>
+            <p>Dataset processing and analysis.</p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 Scikit-learn</h3>
+            <p>Machine Learning model development.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎨 HTML and CSS</h3>
+            <p>Website design.</p>
+        </div>
+
+        <div class="card">
+            <h3>📈 Matplotlib</h3>
+            <p>Data visualization.</p>
+        </div>
+
+        <div class="card">
+            <h3>📉 Seaborn</h3>
+            <p>Statistical data visualization.</p>
+        </div>
+    </div>
+</section>
+
+<!-- DISCLAIMER -->
+<section class="section disclaimer">
+    <h2>⚠️ Important Disclaimer</h2>
+
+    <p>
+        This project is developed for educational purposes only.
+        Machine Learning predictions are not a medical diagnosis.
+        Consult a qualified healthcare professional for testing,
+        diagnosis and treatment.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h2 style="color:white;">💙 Diabetes Risk Prediction</h2>
+
+    <p>Machine Learning Based Diabetes Risk Analysis</p>
+
+    <p>MCA Mini Project | Python | Flask</p>
+
+    <p>© 2026 All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+
